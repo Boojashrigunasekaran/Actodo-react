@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/actodo-react/static/css/main.c398d6bf.css",
+    "main.js": "/actodo-react/static/js/main.1224f8eb.js",
+    "index.html": "/actodo-react/index.html",
+    "main.c398d6bf.css.map": "/actodo-react/static/css/main.c398d6bf.css.map",
+    "main.1224f8eb.js.map": "/actodo-react/static/js/main.1224f8eb.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c398d6bf.css",
+    "static/js/main.1224f8eb.js"
+  ]
+}
